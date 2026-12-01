@@ -1,0 +1,36 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9;
+    color: #333;
+    max-width: 700px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+h1 { 
+    color: #d442f5;
+}
+
+h2 {
+    color: #d442f5;
+    border-bottom: 2px solid #ddd;
+    padding-bottom: 5px;
+}
+
+p { 
+    font-size: 18px;
+}
+
+.przycisk {
+    display: inline-block;
+    background-color: #c03ee6;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    margin-right: 10px;
+}
+
+.przycisk:hover {
+    background-color: #8e24aa;
+}
