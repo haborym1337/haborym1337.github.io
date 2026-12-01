@@ -29,8 +29,24 @@ p {
     border-radius: 8px;
     text-decoration: none;
     margin-right: 10px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
 }
 
 .przycisk:hover {
     background-color: #8e24aa;
+}
+
+input { 
+    padding: 10px;
+    font-size: 16px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    width: 120px;
+}
+
+input:focus {
+    outline: none;
+    border-color: #c03ee6;
 }
