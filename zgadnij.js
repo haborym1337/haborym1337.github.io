@@ -1,8 +1,9 @@
 const pole = document.getElementById("pole");
 const przycisk = document.getElementById("sprawdź");
 const wynik = document.getElementById("wynik");
+const nowaGra = document.getElementById("nowaGra");
 
-const tajnaLiczba = Math.floor(Math.random() * 100) + 1;
+let tajnaLiczba = Math.floor(Math.random() * 100) + 1;
 let proby = 0;
 
 
@@ -29,4 +30,17 @@ przycisk.addEventListener("click", function () {
             wynik.textContent = liczba + " to za dużo. Spróbuj niżej!";    
         }
         
+});
+
+pole.addEventListener("keydown", function (event) {
+    if (event.key === "Enter") {
+        przycisk.click();
+    }
+});
+
+nowaGra.addEventListener("click", function () {
+    tajnaLiczba = Math.floor(Math.random() * 100) + 1;
+    proby = 0;
+    pole.value = "";
+    wynik.textContent = "";
 });
